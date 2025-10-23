@@ -1,0 +1,10 @@
+[
+  { "_id":"c1","client":"Alice Landaverde","gender":"female","isActive":true,"balance":1200.5,"picture":"https://picsum.photos/seed/c1/200" },
+  { "_id":"c2","client":"Áaron Castillo","gender":"male","isActive":true,"balance":800,"picture":"https://picsum.photos/seed/c2/200" },
+  { "_id":"c3","client":"Ruth Calles","gender":"female","isActive":false,"balance":50.25,"picture":"https://picsum.photos/seed/c3/200" },
+  { "_id":"c4","client":"Leonardo Gómez","gender":"male","isActive":true,"balance":400,"picture":"https://picsum.photos/seed/c4/200" },
+  { "_id":"c5","client":"Sara Vela","gender":"female","isActive":true,"balance":999.99,"picture":"https://picsum.photos/seed/c5/200" },
+  { "_id":"c6","client":"Lucas Menjivar","gender":"male","isActive":false,"balance":10,"picture":"https://picsum.photos/seed/c6/200" },
+  { "_id":"c7","client":"Laura López","gender":"female","isActive":true,"balance":175.75,"picture":"https://picsum.photos/seed/c7/200" }
+]
+
